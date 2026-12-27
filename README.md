@@ -17,7 +17,6 @@ I’m a full-stack web developer with a deep focus on backend engineering. I wor
 
 ### 🌐 Connect with Me:
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harham034@gmail.com)  
-[![Portfolio](https://img.shields.io/badge/Portfolio-12100E?style=for-the-badge&logo=About.me&logoColor=white)](https://arham-portfolio-bice.vercel.app/)
 
 ---
 
